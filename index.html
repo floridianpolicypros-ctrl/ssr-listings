@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Available Listings | Southern Select Realty | Carlos Sevilla</title>
+<meta name="description" content="Rentals in Lake Park, a lake-view townhouse for sale in West Palm Beach and a nursery site for lease in Riviera Beach. Request a showing or join the waitlist.">
+<meta property="og:title" content="Available Listings | Southern Select Realty">
+<meta property="og:description" content="Lake Park condos for rent and a ±3-acre nursery site for lease. Request a showing or join the waitlist.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6F1E7; --sand:#EADFCB; --ink:#1C2A2E; --muted:#5B6A6E;
+    --sea:#1F4E5A; --green:#1E4D3A; --gold:#C9A45C; --white:#fff;
+    --serif:"Lora",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--sea)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px 22px}
+  .bar .brand{background:rgba(255,255,255,.92);border-radius:12px;padding:6px 12px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+  .bar img{height:40px;width:auto;display:block}
+  .btn{display:inline-block;background:var(--gold);color:#1b1b1b;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;letter-spacing:.2px;border:0;cursor:pointer;font-size:16px;text-align:center}
+  .btn:hover{filter:brightness(1.05)}
+  .btn.small{padding:9px 16px;font-size:14px}
+  .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.6)}
+  .btn.line{background:transparent;color:var(--sea);border:1.5px solid var(--sea)}
+
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#14303a url(img/hero.jpg) center 55%/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,30,.30) 0%,rgba(10,25,30,.25) 30%,rgba(10,25,30,.88) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding-bottom:8vh;width:100%}
+  .pill{display:inline-block;background:var(--green);color:#fff;font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6.4vw,72px);line-height:1.05;margin:16px 0 8px}
+  .hero .sub{font-size:clamp(15px,1.8vw,19px);opacity:.94;margin:0 0 26px;max-width:640px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  @media (max-width:700px){
+    .hero{background:#1C2A2E url(img/hero-m.jpg) top center/100% auto no-repeat;min-height:0;display:block}
+    .hero::after{background:linear-gradient(180deg,rgba(10,25,30,.25) 0,rgba(10,25,30,0) 30%,#1C2A2E 125vw)}
+    .hero .wrap{padding-top:96vw;padding-bottom:40px}
+  }
+
+  .strip{background:var(--sea);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:22px}
+  .strip div{text-align:center}
+  .strip b{display:block;font-family:var(--serif);font-size:24px;font-weight:600}
+  .strip span{font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.85}
+  @media (max-width:700px){.strip .wrap{grid-template-columns:repeat(2,1fr);row-gap:18px}}
+
+  section{padding:72px 0}
+  .eyebrow{color:var(--sea);font-weight:700;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;margin:0 0 8px}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4vw,44px);line-height:1.15;margin:0 0 14px}
+  .lead{color:var(--muted);max-width:720px;margin:0 0 34px}
+
+  /* listing cards */
+  .listings{display:grid;gap:34px}
+  .listing{display:grid;grid-template-columns:1.25fr 1fr;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.07)}
+  .listing:nth-child(even){grid-template-columns:1fr 1.25fr}
+  .listing:nth-child(even) .photos{order:2}
+  .photos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;min-height:360px;background:#ddd}
+  .photos img{width:100%;height:100%;object-fit:cover}
+  .photos img:first-child{grid-row:span 2}
+  .info{padding:30px 30px 28px;display:flex;flex-direction:column}
+  .status{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+  .s-now{background:#DCEBDD;color:var(--green)}
+  .s-soon{background:#F3E6C8;color:#6A4D12}
+  .s-comm{background:#D9E7EB;color:var(--sea)}
+  .info h3{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.15;margin:0 0 4px}
+  .info .where{color:var(--muted);margin:0 0 14px;font-size:15px}
+  .price{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--green);margin:0 0 4px}
+  .price small{font-family:var(--sans);font-size:15px;font-weight:500;color:var(--muted)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px;padding:0;list-style:none}
+  .facts li{background:var(--cream);border-radius:8px;padding:6px 11px;font-size:14px;font-weight:600}
+  .info p.contact{font-size:14px;color:var(--ink);margin:0 0 18px}
+  .info p.contact a{font-weight:600}
+  .info p.desc{color:var(--muted);font-size:15.5px;margin:0 0 20px}
+  .info .acts{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+  .fine{font-size:13.5px;color:var(--muted)}
+  @media (max-width:860px){
+    .listing,.listing:nth-child(even){grid-template-columns:1fr}
+    .listing:nth-child(even) .photos{order:0}
+    .photos{min-height:0;aspect-ratio:4/3}
+  }
+
+  /* area */
+  .area{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+  .area ul{list-style:none;padding:0;margin:0}
+  .area li{padding:14px 0;border-bottom:1px solid var(--sand)}
+  .area li b{display:block;font-family:var(--serif);font-size:20px;font-weight:600}
+  .area li span{color:var(--muted);font-size:15px}
+  .area img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  @media (max-width:800px){.area{grid-template-columns:1fr}}
+
+  /* request form */
+  .wait{background:var(--sand)}
+  .wait .box{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}
+  .wait .box>div:first-child{position:sticky;top:24px}
+  .steps{padding-left:20px}
+  .steps li{margin-bottom:8px}
+  .formbox{background:#fff;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.08);overflow:hidden}
+  .formbox iframe{width:100%;height:1900px;border:0;display:block}
+  .book{background:#fff;border-radius:14px;padding:18px 18px 20px;margin:22px 0 0;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+  .book b{font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
+  .book p{margin:0 0 12px;font-size:15px;color:var(--muted)}
+  @media (max-width:800px){.wait .box>div:first-child{position:static}.wait .box{grid-template-columns:1fr}.formbox iframe{height:2150px}}
+
+  .agent{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+  .agent img.head{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+  .agent h3{font-family:var(--serif);font-size:24px;margin:0;font-weight:600}
+  .agent p{margin:2px 0;color:var(--muted)}
+  .agent .logo{height:64px;width:auto;margin-left:auto}
+
+  footer{background:var(--ink);color:#b9c4c6;font-size:13.5px;padding:34px 0 90px}
+  footer a{color:#e6ecec}
+  footer .eho{display:flex;gap:10px;align-items:center;margin-bottom:10px;color:#e6ecec;font-weight:600}
+
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;padding:10px 14px;background:rgba(246,241,231,.97);box-shadow:0 -4px 18px rgba(0,0,0,.12)}
+  .sticky .btn{display:block}
+  @media (max-width:800px){.sticky{display:block}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <span class="brand"><img src="img/logo.png" alt="Southern Select Realty"></span>
+  <a class="btn small" href="#request">Request a Showing</a>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <span class="pill">For Lease &amp; For Sale · Palm Beach County</span>
+    <h1>Find your place near the water</h1>
+    <p class="sub">Condos for rent steps from Kelsey Park and the Intracoastal, a lake-view townhouse for sale in Garden Hills, and a ±3-acre nursery and yard site on US-1. Pick a listing, request a showing or join the waitlist.</p>
+    <div class="ctas">
+      <a class="btn" href="#listings">See the Listings</a>
+      <a class="btn ghost" href="#request">Request a Showing</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>Lake Park</b><span>Across from Kelsey Park</span></div>
+    <div><b>Intracoastal</b><span>Steps away</span></div>
+    <div><b>Garden Hills</b><span>Lake-view townhouse</span></div>
+    <div><b>Showings</b><span>By appointment</span></div>
+  </div>
+</div>
+
+<section id="listings">
+  <div class="wrap">
+    <p class="eyebrow">Available listings</p>
+    <h2>What's available now and coming soon</h2>
+    <p class="lead">Every listing is shown by appointment. Tell us which ones you want to see in the form below and we'll set the time.</p>
+
+    <div class="listings">
+
+      <!-- 510 Lake Shore Dr Unit 33 -->
+      <article class="listing" id="u33">
+        <div class="photos">
+          <img src="img/u33-living.jpg" alt="Unit 33 furnished living room" loading="lazy">
+          <img src="img/u33-kitchen.jpg" alt="Unit 33 kitchen with stainless appliances" loading="lazy">
+          <img src="img/u33-balcony.jpg" alt="Unit 33 private balcony" loading="lazy">
+        </div>
+        <div class="info">
+          <span class="status s-now">Available now</span>
+          <h3>510 Lake Shore Dr, Unit 33</h3>
+          <p class="where">Lake Park, FL 33403</p>
+          <p class="price">$2,195<small> /month</small></p>
+          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>Fully furnished</li><li>Water included</li><li>12-month lease</li></ul>
+          <p class="desc">Move-in ready with the furniture already here: full kitchen with stainless appliances, two furnished bedrooms and a private balcony. Minutes from Kelsey Park and the waterfront.</p>
+          <p class="contact">Listing agents: Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a> and Jenn Vigoa · <a href="tel:+15618068228">561-806-8228</a></p>
+          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #33">Request a Showing</a></div>
+        </div>
+      </article>
+
+      <article class="listing" id="u16">
+        <div class="photos">
+          <img src="img/u16-kitchen.jpg" alt="Unit 16 kitchen with stainless appliances" loading="lazy">
+          <img src="img/u16-living.jpg" alt="Unit 16 living area with tile floors" loading="lazy">
+          <img src="img/u16-bath.jpg" alt="Unit 16 bathroom" loading="lazy">
+        </div>
+        <div class="info">
+          <span class="status s-now">Available now</span>
+          <h3>510 Lake Shore Dr, Unit 16</h3>
+          <p class="where">Lake Park, FL 33403 · Near Kelsey Park</p>
+          <p class="price">$1,700<small> /month</small></p>
+          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>698 sq ft</li><li>Water included</li><li>Pets OK</li><li>12-month lease</li></ul>
+          <p class="desc">First-floor unit with an updated kitchen, stainless range and refrigerator, tile floors throughout and a covered, screened balcony. Steps from the Intracoastal. Association approval required; pet size limits and fee apply.</p>
+          <p class="contact">Listing agents: Jenn Vigoa · <a href="tel:+15618068228">561-806-8228</a> and Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
+          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #16">Request a Showing</a></div>
+        </div>
+      </article>
+
+      <!-- 810 Lake Shore Dr Unit 46 -->
+      <article class="listing" id="u46">
+        <div class="photos">
+          <img src="img/u46-kitchen.jpg" alt="Unit 46 renovated kitchen" loading="lazy">
+          <img src="img/u46-living.jpg" alt="Unit 46 renovated kitchen and living area" loading="lazy">
+          <img src="img/u46-bath.jpg" alt="Unit 46 remodeled bathroom" loading="lazy">
+        </div>
+        <div class="info">
+          <span class="status s-soon">Coming soon · Join the waitlist</span>
+          <h3>810 Lake Shore Dr, Unit 46</h3>
+          <p class="where">Lake Park, FL 33403 · Across from Kelsey Park</p>
+          <p class="price">$1,900<small> /month</small></p>
+          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>775 sq ft</li><li>Corner unit</li><li>1-year lease</li></ul>
+          <p class="desc">Newly renovated corner unit: updated kitchen and bath, new stainless appliances, new flooring and an upgraded ductless A/C. Association approval required.</p>
+          <p class="contact">Listing agent: Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
+          <div class="acts"><a class="btn" href="#request" data-pick="810 Lake Shore Dr #46">Join the Waitlist</a></div>
+        </div>
+      </article>
+
+      <article class="listing" id="mendoza">
+        <div class="photos">
+          <img src="img/men-1.jpg" alt="Lake view from the back yard at 5427 Mendoza St" loading="lazy">
+          <img src="img/men-2.jpg" alt="Front of 5427 Mendoza St" loading="lazy">
+          <img src="img/men-3.jpg" alt="Screened patio overlooking the lake" loading="lazy">
+        </div>
+        <div class="info">
+          <span class="status s-soon">For sale · Coming soon</span>
+          <h3>5427 Mendoza St</h3>
+          <p class="where">West Palm Beach, FL 33415 · Garden Hills</p>
+          <p class="price">$345,000<small></small></p>
+          <ul class="facts"><li>2 Bed</li><li>2 Bath</li><li>1,150 sq ft</li><li>Lake view</li><li>Screened patio</li><li>HOA $150/mo</li></ul>
+          <p class="desc">One-story townhouse on the lake in Garden Hills, with a screened patio looking out over the water. Community pool and tennis courts.</p>
+          <p class="contact">Listing agents: Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a> and Jenn Vigoa · <a href="tel:+15618068228">561-806-8228</a></p>
+          <div class="acts"><a class="btn" href="#request" data-pick="5427 Mendoza St">Request a Showing</a></div>
+        </div>
+      </article>
+
+      <!-- 3200 Broadway nursery -->
+      <article class="listing" id="nursery">
+        <div class="photos">
+          <img src="img/nursery.jpg" alt="Aerial view of the 3200 Broadway nursery site" loading="lazy">
+          <img src="img/nursery-office.jpg" alt="Office building at 3200 Broadway" loading="lazy">
+          <img src="img/b810.jpg" alt="Aerial of the area along the Intracoastal" loading="lazy">
+        </div>
+        <div class="info">
+          <span class="status s-comm">Commercial lease · Available May 2027</span>
+          <h3>3200 Broadway</h3>
+          <p class="where">Riviera Beach, FL 33404 · US-1 frontage</p>
+          <p class="price">$20,000<small> /month + NNN</small></p>
+          <ul class="facts"><li>±2.98 acres</li><li>±3,263 sq ft office</li><li>Garages &amp; storage</li><li>Zoned DG</li></ul>
+          <p class="desc">A rare nursery and yard site with a large open working and growing yard, about 5,062 sq ft under roof, minutes to Singer Island, Palm Beach Gardens and I-95. Tenant to verify zoning and permitted use with the City of Riviera Beach.</p>
+          <p class="contact">Listing agent: Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
+          <div class="acts"><a class="btn" href="#request" data-pick="3200 Broadway (nursery site)">Request a Tour</a></div>
+        </div>
+      </article>
+
+      <!-- HOLD: 810 Lake Shore Dr Unit 25. Turn on after the 12/21 closing and a signed lease listing agreement. -->
+      <!--
+      <article class="listing" id="u25"> ... </article>
+      -->
+
+    </div>
+  </div>
+</section>
+
+<section id="area" style="padding-top:20px">
+  <div class="wrap area">
+    <div>
+      <p class="eyebrow">The neighborhood</p>
+      <h2>Lake Park, on the water</h2>
+      <p class="lead">Parks, the marina and the beaches are all close by.</p>
+      <ul>
+        <li><b>Kelsey Park</b><span>Across the street from 810 Lake Shore Dr</span></li>
+        <li><b>Lake Park Harbor Marina</b><span>Boating and waterfront events</span></li>
+        <li><b>Peanut Island</b><span>A short water taxi ride</span></li>
+        <li><b>Singer Island beaches</b><span>Minutes across the Intracoastal</span></li>
+        <li><b>MacArthur Beach State Park</b><span>Trails, kayaking and an unspoiled stretch of coast</span></li>
+      </ul>
+    </div>
+    <img src="img/b510.jpg" alt="Aerial view of Lake Park along the Intracoastal" loading="lazy">
+  </div>
+</section>
+
+<section class="wait" id="request">
+  <div class="wrap box">
+    <div>
+      <p class="eyebrow">Showings &amp; waitlist</p>
+      <h2>Request a showing</h2>
+      <ol class="steps">
+        <li>Pick the listings you want to see in the form.</li>
+        <li>Tell us your move-in date and the times that work for you.</li>
+        <li>We confirm your showing by phone or email. Coming-soon listings go on the waitlist and you're contacted in the order received.</li>
+      </ol>
+      <div class="book">
+        <b>Prefer to pick a time yourself?</b>
+        <p>Book a showing slot on Carlos's calendar for any listing that's available now.</p>
+        <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing Time</a>
+      </div>
+      <p class="fine" style="margin-top:18px">Joining a waitlist does not reserve a unit or guarantee approval. Condo rentals require association approval.</p>
+      <p class="fine">Working with a REALTOR®? Have your agent call 561-941-9007 to schedule.</p>
+    </div>
+    <div class="formbox">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf9E-hBCPidOp3bz43o28iLbUSbZHpskwAZqfiXPINgdAMPQw/viewform?embedded=true" title="Showing request and waitlist form" loading="lazy">Loading the form…</iframe>
+    </div>
+  </div>
+</section>
+
+<section style="padding:54px 0">
+  <div class="wrap agent">
+    <img class="head" src="img/carlos.png" alt="Carlos Sevilla">
+    <div>
+      <h3>Carlos Sevilla, REALTOR&reg;</h3>
+      <p>Southern Select Realty · Lic. SL3589106</p>
+      <p><a href="tel:+15619419007">561-941-9007</a> · <a href="mailto:csevillaagency@gmail.com?subject=Showing%20request">csevillaagency@gmail.com</a></p>
+    </div>
+    <img class="logo" src="img/logo.png" alt="Southern Select Realty logo">
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="eho">
+      <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 11h3v10h16V11h3L12 2zm-6 9.6L12 6.6l6 5V19H6v-7.4zM8 12h8v2H8zm0 3h8v2H8z"/></svg>
+      Equal Housing Opportunity
+    </div>
+    <p>Southern Select Realty · 202 N Swinton Ave, Delray Beach, FL 33444. Information is believed accurate but not guaranteed and is subject to change. Prices, availability and terms may change without notice. Commercial tenants must verify zoning and permitted use with the city.</p>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn" href="#request">Request a Showing</a></div>
+</body>
+</html>
