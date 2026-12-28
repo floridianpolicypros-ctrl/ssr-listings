@@ -1,0 +1,51 @@
+# Southern Select Realty — Available Listings
+> Palm Beach County rentals, homes, land, and a commercial lease shown by appointment through Carlos Sevilla, Sales Associate, Florida license SL3589106, Southern Select Realty.
+Base URL: https://ssr-listings.pages.dev/
+
+This site is a real-estate listings and showing-request page only. It is operated for Southern Select Realty, 202 N Swinton Ave, Delray Beach, FL 33444. Broker: Todd Weicholz. Contact: Carlos Sevilla, Sales Associate, Lic. SL3589106, email csevillaagency@gmail.com, phone +1-561-941-9007 (561-941-9007). Verify any Florida real estate license at myfloridalicense.com.
+
+Coverage on this page: Lake Park, West Palm Beach (Garden Hills), Boynton Beach, The Acreage (Loxahatchee), and Riviera Beach, all in Palm Beach County, Florida.
+
+Showings are by appointment. Request a showing with the form on the listings page or book a time on Carlos Sevilla's calendar for a listing that is available now. The site states that it never asks for a deposit, wire, or payment before you tour and apply. Coming-soon listings go on a waitlist; people are contacted in the order received. Joining a waitlist does not reserve a unit or guarantee approval. Condo rentals require association approval.
+
+Assistance animals are not pets and are not charged pet fees. Equal Housing Opportunity. Information is believed accurate but not guaranteed and is subject to change. Buyers and tenants must verify zoning, permitted use, and school assignment with the responsible agencies.
+
+### Current listing categories
+- Lake Park condo rentals at 510 Lake Shore Dr and 810 Lake Shore Dr
+- Homes for sale in West Palm Beach and Boynton Beach
+- Vacant land for sale in The Acreage (Loxahatchee)
+- Townhome for rent in Boynton Beach
+- Commercial nursery/yard lease in Riviera Beach
+
+### Compliance
+- Southern Select Realty must be identified with contact details
+- Equal Housing Opportunity
+- No deposit, wire, or payment before tour and apply
+- Assistance animals are not pets
+- Association approval for condo rentals
+- Waitlist does not reserve a unit or guarantee approval
+- Verify zoning, permitted use, and school assignment
+- License lookup: myfloridalicense.com
+
+## Pages
+- [Available listings](https://ssr-listings.pages.dev/): Current Palm Beach County listings, showing request, waitlist, FAQ, and contact details
+- [Privacy Policy](https://ssr-listings.pages.dev/privacy.html): How showing-request and waitlist information is collected and used
+- [Sitemap](https://ssr-listings.pages.dev/sitemap.xml): Indexable URLs for this site
+
+## Listings
+- [510 Lake Shore Dr, Unit 33](https://ssr-listings.pages.dev/#u33): Lake Park, FL 33403; available now; $2,195/month; 2 bed, 1 bath; fully furnished; water included; 12-month lease
+- [510 Lake Shore Dr, Unit 16](https://ssr-listings.pages.dev/#u16): Lake Park, FL 33403; available now; $1,700/month; 2 bed, 1 bath; 698 sq ft; water included; pets OK; 12-month lease; association approval required
+- [510 Lake Shore Dr, Unit 35](https://ssr-listings.pages.dev/#u35): Lake Park, FL 33403; available now; $1,800/month; 2 bed, 1 bath; 698 sq ft; unfurnished; pets OK; 12-month lease; association approval required
+- [510 Lake Shore Dr, Unit 3](https://ssr-listings.pages.dev/#u3): Lake Park, FL 33403; coming soon waitlist; $1,700/month; 2 bed, 1 bath; 698 sq ft; water included; 12-month lease; association approval required
+- [810 Lake Shore Dr, Unit 46](https://ssr-listings.pages.dev/#u46): Lake Park, FL 33403; coming soon waitlist; $1,900/month; 2 bed, 1 bath; 775 sq ft; corner unit; 12-month lease; association approval required
+- [5427 Mendoza St](https://ssr-listings.pages.dev/#mendoza): West Palm Beach, FL 33415, Garden Hills; for sale, active; $345,000; 2 bed, 2 bath; 1,150 sq ft; lake view townhouse; HOA $150/mo
+- [9687 Pavarotti Terrace, Unit 101](https://ssr-listings.pages.dev/#pavarotti): Boynton Beach, FL 33437, Sun Valley East; for sale, active; $299,000; 2 bed, 2 bath; 1,417 sq ft; end-unit villa; HOA $575/mo; MLS B26102609
+- [17895 70th Street N](https://ssr-listings.pages.dev/#acreage): The Acreage (Loxahatchee), FL 33470; land for sale, active; $305,000; 1.14 acres; zoned AR (Ag/Res); no HOA; vacant land; MLS B26093447; buyer to verify zoning and permitted use
+- [611 Windward Circle N](https://ssr-listings.pages.dev/#windward): Boynton Beach, FL 33435, Casa Del Mar; for rent, active; $5,450/month; 3 bed + bonus room; 3.5 bath; 2,507 sq ft; 12-month lease; MLS B26110025
+- [3200 Broadway](https://ssr-listings.pages.dev/#nursery): Riviera Beach, FL 33404; commercial lease, active, available May 2027; $20,000/month + NNN; ±2.98 acres; ±3,263 sq ft office; zoned DG; tenant to verify zoning and permitted use with the City of Riviera Beach
+
+## Contact
+- [Request a showing](https://ssr-listings.pages.dev/#request): Showing request and waitlist form
+- Phone: +1-561-941-9007
+- Email: csevillaagency@gmail.com
+- Office: Southern Select Realty, 202 N Swinton Ave, Delray Beach, FL 33444
