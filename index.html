@@ -734,9 +734,18 @@
   a{color:var(--sea)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 
-  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px 22px}
-  .bar .brand{background:rgba(255,255,255,.92);border-radius:12px;padding:6px 12px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 22px}
+  .bar .brand{background:rgba(255,255,255,.92);border-radius:12px;padding:6px 12px;box-shadow:0 4px 14px rgba(0,0,0,.18);flex:0 0 auto}
   .bar img{height:40px;width:auto;display:block}
+  .bar .actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  .bar .phone{display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.94);color:var(--ink);font-weight:700;text-decoration:none;padding:9px 14px;border-radius:999px;font-size:15px;letter-spacing:.2px;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}
+  .bar .phone:hover{filter:brightness(1.03)}
+  @media (max-width:520px){
+    .bar{padding:12px 14px}
+    .bar img{height:34px}
+    .bar .phone{font-size:14px;padding:8px 12px}
+    .bar .btn.small{display:none}
+  }
   .btn{display:inline-block;background:var(--gold);color:#1b1b1b;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;letter-spacing:.2px;border:0;cursor:pointer;font-size:16px;text-align:center}
   .btn:hover{filter:brightness(1.05)}
   .btn.small{padding:9px 16px;font-size:14px}
@@ -750,10 +759,13 @@
   .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6.4vw,72px);line-height:1.05;margin:16px 0 8px}
   .hero .sub{font-size:clamp(15px,1.8vw,19px);opacity:.94;margin:0 0 26px;max-width:640px}
   .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .hero .call{margin:14px 0 0;font-size:clamp(20px,2.4vw,26px);font-weight:700}
+  .hero .call a{color:#fff;text-decoration:none;border-bottom:2px solid var(--gold)}
+  .hero .call span{display:block;font-size:13px;font-weight:600;letter-spacing:.4px;opacity:.9;margin-bottom:2px}
   @media (max-width:700px){
     .hero{background:#1C2A2E url(img/hero-m.jpg) top center/100% auto no-repeat;min-height:0;display:block}
     .hero::after{background:linear-gradient(180deg,rgba(10,25,30,.25) 0,rgba(10,25,30,0) 30%,#1C2A2E 125vw)}
-    .hero .wrap{padding-top:96vw;padding-bottom:40px}
+    .hero .wrap{padding-top:96vw;padding-bottom:108px}
   }
 
   .strip{background:var(--sea);color:#fff}
@@ -825,6 +837,11 @@
   .agent h3{font-family:var(--serif);font-size:24px;margin:0;font-weight:600}
   .agent p{margin:2px 0;color:var(--muted)}
   .agent .logo{height:64px;width:auto;margin-left:auto}
+  .agent .phone{margin-top:8px;font-size:22px;font-weight:700}
+  .agent .phone a{color:var(--sea);text-decoration:none}
+  .call-line{margin:16px 0 0;font-size:18px;font-weight:700;color:var(--ink)}
+  .call-line a{color:var(--sea);text-decoration:none}
+  .fine a{font-weight:700}
 
   .faq details{background:#fff;border-radius:14px;padding:4px 20px 2px;margin:0 0 12px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
   .faq summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none}
@@ -838,27 +855,35 @@
   footer a{color:#e6ecec}
   footer .eho{display:flex;gap:10px;align-items:center;margin-bottom:10px;color:#e6ecec;font-weight:600}
 
-  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;padding:10px 14px;background:rgba(246,241,231,.97);box-shadow:0 -4px 18px rgba(0,0,0,.12)}
-  .sticky .btn{display:block}
-  @media (max-width:800px){.sticky{display:block}}
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:8px;padding:10px 14px;background:rgba(246,241,231,.97);box-shadow:0 -4px 18px rgba(0,0,0,.12)}
+  .sticky .btn{display:block;flex:1;padding:12px 10px;font-size:15px}
+  @media (max-width:800px){.sticky{display:flex}}
+  @media (max-width:400px){
+    .sticky .btn{font-size:13.5px;padding:12px 8px;white-space:nowrap}
+  }
 </style>
 </head>
 <body>
 
 <header class="bar">
   <span class="brand"><img src="img/logo.png" alt="Southern Select Realty"></span>
-  <a class="btn small" href="#request">Request a Showing</a>
+  <div class="actions">
+    <a class="phone" href="tel:+15619419007" aria-label="Call Southern Select Realty at 561-941-9007">561-941-9007</a>
+    <a class="btn small" href="#request">Request a Showing</a>
+  </div>
 </header>
 
 <section class="hero" style="padding:0">
   <div class="wrap">
     <span class="pill">Southern Select Realty · Palm Beach County</span>
+    <p class="call"><span>Carlos Sevilla · Southern Select Realty</span><a href="tel:+15619419007">561-941-9007</a></p>
     <h1>Palm Beach County rentals and homes, shown by appointment</h1>
     <p class="sub">Condos and townhomes for rent, homes and land for sale, from Lake Park to Boynton Beach and The Acreage. Pick a listing and request a showing; we'll call you within one business hour.</p>
     <p class="sub" style="font-size:14px;opacity:.9">We never ask for a deposit, wire or payment before you tour and apply.</p>
     <div class="ctas">
       <a class="btn" href="#listings">See the Listings</a>
       <a class="btn ghost" href="#request">Request a Showing</a>
+      <a class="btn ghost" href="tel:+15619419007">Call 561-941-9007</a>
     </div>
   </div>
 </section>
@@ -1108,8 +1133,9 @@
         <p>Book a showing slot on Carlos's calendar for any listing that's available now.</p>
         <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing Time</a>
       </div>
+      <p class="call-line">Call Southern Select Realty at <a href="tel:+15619419007">561-941-9007</a></p>
       <p class="fine" style="margin-top:18px">Joining a waitlist does not reserve a unit or guarantee approval. Condo rentals require association approval.</p>
-      <p class="fine">Working with a REALTOR®? Have your agent call 561-941-9007 to schedule.</p>
+      <p class="fine">Working with a REALTOR®? Have your agent call <a href="tel:+15619419007">561-941-9007</a> to schedule.</p>
     </div>
     <div class="formbox">
       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf9E-hBCPidOp3bz43o28iLbUSbZHpskwAZqfiXPINgdAMPQw/viewform?embedded=true" title="Showing request and waitlist form" loading="lazy">Loading the form…</iframe>
@@ -1124,7 +1150,8 @@
       <h3>Carlos Sevilla, REALTOR&reg;</h3>
       <p>Sales Associate, Lic. SL3589106 · Southern Select Realty, Licensed Real Estate Broker</p>
       <p style="font-size:13px">Verify any Florida real estate license at myfloridalicense.com.</p>
-      <p><a href="tel:+15619419007">561-941-9007</a></p>
+      <p class="phone"><a href="tel:+15619419007">561-941-9007</a></p>
+      <p>Southern Select Realty · 202 N Swinton Ave, Delray Beach, FL 33444</p>
     </div>
     <img class="logo" src="img/logo.png" alt="Southern Select Realty logo">
   </div>
@@ -1170,12 +1197,15 @@
       <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 11h3v10h16V11h3L12 2zm-6 9.6L12 6.6l6 5V19H6v-7.4zM8 12h8v2H8zm0 3h8v2H8z"/></svg>
       Equal Housing Opportunity
     </div>
-    <p>Southern Select Realty · 202 N Swinton Ave, Delray Beach, FL 33444. Information is believed accurate but not guaranteed and is subject to change. Prices, availability and terms may change without notice. Commercial tenants must verify zoning and permitted use with the city.</p>
+    <p>Southern Select Realty · <a href="tel:+15619419007">561-941-9007</a> · 202 N Swinton Ave, Delray Beach, FL 33444. Information is believed accurate but not guaranteed and is subject to change. Prices, availability and terms may change without notice. Commercial tenants must verify zoning and permitted use with the city.</p>
     <p><a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
 
-<div class="sticky"><a class="btn" href="#request">Request a Showing</a></div>
+<div class="sticky">
+  <a class="btn line" href="tel:+15619419007">Call 561-941-9007</a>
+  <a class="btn" href="#request">Request a Showing</a>
+</div>
 <script>
 (function(){
   var BASE="https://docs.google.com/forms/d/e/1FAIpQLSf9E-hBCPidOp3bz43o28iLbUSbZHpskwAZqfiXPINgdAMPQw/viewform?embedded=true", ENTRY="entry.1416703635";
