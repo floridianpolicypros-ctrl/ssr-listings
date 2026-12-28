@@ -31,6 +31,8 @@
   .btn:hover{filter:brightness(1.05)}
   .btn.small{padding:9px 16px;font-size:14px}
   .btn.line{background:transparent;color:var(--sea);border:1.5px solid var(--sea)}
+  .btn.call{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#0B6B38;color:#fff;font-weight:800;border:2px solid #0B6B38;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .btn.call:hover{filter:brightness(1.08);color:#fff}
   main{padding:72px 0 48px}
   .eyebrow{color:var(--sea);font-weight:700;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;margin:0 0 8px}
   h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,52px);line-height:1.15;margin:0 0 14px}
@@ -57,6 +59,7 @@
     <h1>This page could not be found</h1>
     <p class="lead">The listing or page you requested is not on this site. Return to the current Palm Beach County listings, or contact Carlos Sevilla to schedule a showing.</p>
     <div class="ctas">
+      <a class="btn call" href="tel:+15619419007">Call 561-941-9007</a>
       <a class="btn" href="/#listings">See the Listings</a>
       <a class="btn line" href="/#request">Request a Showing</a>
     </div>
@@ -65,7 +68,7 @@
       <h2>Carlos Sevilla, Sales Associate</h2>
       <p>Lic. SL3589106 · Southern Select Realty, Licensed Real Estate Broker</p>
       <p>202 N Swinton Ave, Delray Beach, FL 33444</p>
-      <p><a href="tel:+15619419007">561-941-9007</a></p>
+      <p><a class="btn call" href="tel:+15619419007">Call 561-941-9007</a></p>
       <p>Verify any Florida real estate license at <a href="https://www.myfloridalicense.com/" target="_blank" rel="noopener">myfloridalicense.com</a>.</p>
       <p>We never ask for a deposit, wire or payment before you tour and apply.</p>
     </div>

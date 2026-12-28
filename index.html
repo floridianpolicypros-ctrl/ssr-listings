@@ -118,7 +118,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Southern Select Realty available listings",
-  "numberOfItems": 11,
+  "numberOfItems": 10,
   "itemListOrder": "https://schema.org/ItemListUnordered",
   "itemListElement": [
     {
@@ -656,41 +656,6 @@
           "description": "$20,000 /month + NNN. Commercial lease, active, available May 2027."
         }
       }
-    },
-    {
-      "@type": "ListItem",
-      "position": 11,
-      "url": "https://ssr-listings.pages.dev/#3140",
-      "item": {
-        "@type": "RealEstateListing",
-        "@id": "https://ssr-listings.pages.dev/#3140",
-        "url": "https://ssr-listings.pages.dev/#3140",
-        "name": "3140 Lake Shore Dr, Riviera Beach, FL",
-        "description": "Coming soon: 20 newly renovated 2-bedroom, 1-bath apartments on the Intracoastal Waterway in Riviera Beach, with a private pier and pool, minutes from Singer Island beaches. Pricing and availability TBA. Joining a waitlist does not reserve a unit or guarantee approval.",
-        "image": "https://ssr-listings.pages.dev/img/3140-apartments.jpg",
-        "about": {
-          "@type": "ApartmentComplex",
-          "name": "3140 Lake Shore Dr",
-          "numberOfAccommodationUnits": 20,
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "3140 Lake Shore Dr",
-            "addressLocality": "Riviera Beach",
-            "addressRegion": "FL",
-            "addressCountry": "US"
-          }
-        },
-        "offers": {
-          "@type": "Offer",
-          "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
-          "availability": "https://schema.org/PreOrder",
-          "url": "https://3140-lake-shore.pages.dev",
-          "description": "Pricing and availability TBA. Join the waitlist for pricing and launch updates.",
-          "offeredBy": {
-            "@id": "https://ssr-listings.pages.dev/#brokerage"
-          }
-        }
-      }
     }
   ]
 }
@@ -771,18 +736,22 @@
   .bar .brand{background:rgba(255,255,255,.92);border-radius:12px;padding:6px 12px;box-shadow:0 4px 14px rgba(0,0,0,.18);flex:0 0 auto}
   .bar img{height:40px;width:auto;display:block}
   .bar .actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
-  .bar .btn.small{white-space:nowrap}
+  .bar .btn{white-space:nowrap}
   @media (max-width:700px){
     .bar{flex-wrap:wrap;padding:12px 14px}
     .bar img{height:34px}
     .bar .actions{width:100%;margin-left:0}
-    .bar .actions .btn{flex:1;padding:10px 12px;font-size:14px}
+    .bar .actions .btn{flex:1;padding:12px 10px;font-size:14px}
   }
   .btn{display:inline-block;background:var(--gold);color:#1b1b1b;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;letter-spacing:.2px;border:0;cursor:pointer;font-size:16px;text-align:center}
   .btn:hover{filter:brightness(1.05)}
   .btn.small{padding:9px 16px;font-size:14px}
   .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.6)}
   .btn.line{background:transparent;color:var(--sea);border:1.5px solid var(--sea)}
+  .btn.call{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#0B6B38;color:#fff;font-weight:800;border:2px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.32);letter-spacing:.15px}
+  .btn.call:hover{filter:brightness(1.08);color:#fff}
+  .btn.call svg{width:18px;height:18px;flex:0 0 auto}
+  .bar .btn.call{padding:11px 16px;font-size:15px}
 
   .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#14303a url(img/hero.jpg) center 55%/cover no-repeat}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,30,.30) 0%,rgba(10,25,30,.25) 30%,rgba(10,25,30,.88) 100%)}
@@ -791,13 +760,13 @@
   .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6.4vw,72px);line-height:1.05;margin:16px 0 8px}
   .hero .sub{font-size:clamp(15px,1.8vw,19px);opacity:.94;margin:0 0 26px;max-width:640px}
   .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-  .hero .call{margin:14px 0 0;font-size:clamp(20px,2.4vw,26px);font-weight:700}
-  .hero .call a{color:#fff;text-decoration:none;border-bottom:2px solid var(--gold)}
-  .hero .call span{display:block;font-size:13px;font-weight:600;letter-spacing:.4px;opacity:.9;margin-bottom:2px}
+  .hero .who{margin:14px 0 0;font-size:14px;font-weight:700;letter-spacing:.3px}
+  .hero .ctas .btn.call{padding:15px 24px;font-size:18px}
+  .hero .ctas .btn.call svg{width:20px;height:20px}
   @media (max-width:700px){
     .hero{background:#1C2A2E url(img/hero-m.jpg) top center/100% auto no-repeat;min-height:0;display:block}
     .hero::after{background:linear-gradient(180deg,rgba(10,25,30,.25) 0,rgba(10,25,30,0) 30%,#1C2A2E 125vw)}
-    .hero .wrap{padding-top:96vw;padding-bottom:108px}
+    .hero .wrap{padding-top:96vw;padding-bottom:196px}
   }
 
   .strip{background:var(--sea);color:#fff}
@@ -838,6 +807,7 @@
   .info p.desc{color:var(--muted);font-size:15.5px;margin:0 0 20px}
   .info .acts{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
   .info .acts .btn{padding:11px 16px;font-size:14px}
+  .info .acts .btn.call{border-color:#0B6B38}
   .action-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
   .broker-line{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--ink);margin:0 0 6px}
   footer .broker-line{color:#fff;font-size:18px}
@@ -894,10 +864,12 @@
   footer .eho{display:flex;gap:10px;align-items:center;margin-bottom:10px;color:#e6ecec;font-weight:600}
 
   .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:8px;padding:10px 14px;background:rgba(246,241,231,.97);box-shadow:0 -4px 18px rgba(0,0,0,.12)}
-  .sticky .btn{display:block;flex:1;padding:12px 10px;font-size:15px}
+  .sticky .btn{display:flex;align-items:center;justify-content:center;flex:1;padding:13px 10px;font-size:15px}
+  .sticky .btn.call{border-color:#0B6B38;font-weight:800}
   @media (max-width:800px){.sticky{display:flex}}
   @media (max-width:400px){
-    .sticky .btn{font-size:13.5px;padding:12px 8px;white-space:nowrap}
+    .sticky .btn{font-size:13px;padding:12px 6px;white-space:nowrap}
+    .sticky .btn.call svg{width:16px;height:16px}
   }
 </style>
 </head>
@@ -906,20 +878,20 @@
 <header class="bar">
   <span class="brand"><img src="img/logo.png" alt="Southern Select Realty"></span>
   <div class="actions">
-    <a class="btn small" href="tel:+15619419007">Call 561-941-9007</a>
-    <a class="btn small" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+    <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+    <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
   </div>
 </header>
 
 <section class="hero" style="padding:0">
   <div class="wrap">
     <span class="pill">Southern Select Realty · Palm Beach County</span>
-    <p class="call"><span>Carlos Sevilla · Southern Select Realty</span><a href="tel:+15619419007">561-941-9007</a></p>
+    <p class="who">Carlos Sevilla · Southern Select Realty</p>
     <h1>Palm Beach County rentals and homes, shown by appointment</h1>
     <p class="sub">Condos and townhomes for rent, homes and land for sale, from Lake Park to Boynton Beach and The Acreage. Pick a listing and request a showing; we'll call you within one business hour.</p>
     <p class="sub" style="font-size:14px;opacity:.9">We never ask for a deposit, wire or payment before you tour and apply.</p>
     <div class="ctas">
-      <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+      <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
       <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
       <a class="btn ghost" href="#listings">See the Listings</a>
       <a class="btn ghost" href="#request">Request a Showing</a>
@@ -956,10 +928,13 @@
           <h3>510 Lake Shore Dr, Unit 33</h3>
           <p class="where">Lake Park, FL 33403</p>
           <p class="price">$2,195<small> /month</small></p>
-          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>Fully furnished</li><li>Water included</li><li>12-month lease</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">1 Bath</li><li>Fully furnished</li><li>Water included</li><li>12-month lease</li></ul>
           <p class="desc">Move-in ready with the furniture already here: full kitchen with stainless appliances, two furnished bedrooms and a private balcony. Minutes from Kelsey Park and the waterfront.</p>
           <p class="contact">Listing agents: Carlos Sevilla and Jenn Vigoa · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #33">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #33">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -974,10 +949,13 @@
           <h3>510 Lake Shore Dr, Unit 16</h3>
           <p class="where">Lake Park, FL 33403 · Near Kelsey Park</p>
           <p class="price">$1,700<small> /month</small></p>
-          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>698 sq ft</li><li>Water included</li><li>Pets OK</li><li>12-month lease</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">1 Bath</li><li class="key">698 sq ft</li><li>Water included</li><li>Pets OK</li><li>12-month lease</li></ul>
           <p class="desc">First-floor unit with an updated kitchen, stainless range and refrigerator, tile floors throughout and a covered, screened balcony. Steps from the Intracoastal. Association approval required; pet size limits and fee apply. Assistance animals are not pets and are not charged pet fees.</p>
           <p class="contact">Listing agents: Jenn Vigoa and Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #16">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #16">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -993,10 +971,13 @@
           <h3>510 Lake Shore Dr, Unit 35</h3>
           <p class="where">Lake Park, FL 33403 · Near Kelsey Park</p>
           <p class="price">$1,800<small> /month</small></p>
-          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>698 sq ft</li><li>Unfurnished</li><li>Pets OK</li><li>12-month lease</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">1 Bath</li><li class="key">698 sq ft</li><li>Unfurnished</li><li>Pets OK</li><li>12-month lease</li></ul>
           <p class="desc">Second-floor unit with tile floors throughout, a covered balcony and an assigned parking space. Across the street from the Intracoastal and near Kelsey Park. Association approval required; pet fee applies. Assistance animals are not pets and are not charged pet fees.</p>
           <p class="contact">Listing agents: Jenn Vigoa and Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #35">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #35">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -1010,10 +991,12 @@
           <h3>510 Lake Shore Dr, Unit 3</h3>
           <p class="where">Lake Park, FL 33403 · Near Kelsey Park</p>
           <p class="price">$1,700<small> /month</small></p>
-          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>698 sq ft</li><li>Water included</li><li>12-month lease</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">1 Bath</li><li class="key">698 sq ft</li><li>Water included</li><li>12-month lease</li></ul>
           <p class="desc">2-bedroom, 1-bath unit with a private patio, across the street from the Intracoastal and near Kelsey Park. Unit photos coming soon. Association approval required.</p>
           <p class="contact">Listing agents: Jenn Vigoa and Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #3">Join the Waitlist</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="510 Lake Shore Dr #3">Join the Waitlist</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+          </div>
         </div>
       </article>
 
@@ -1029,10 +1012,12 @@
           <h3>810 Lake Shore Dr, Unit 46</h3>
           <p class="where">Lake Park, FL 33403 · Across from Kelsey Park</p>
           <p class="price">$1,900<small> /month</small></p>
-          <ul class="facts"><li>2 Bed</li><li>1 Bath</li><li>775 sq ft</li><li>Corner unit</li><li>12-month lease</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">1 Bath</li><li class="key">775 sq ft</li><li>Corner unit</li><li>12-month lease</li></ul>
           <p class="desc">Newly renovated corner unit: updated kitchen and bath, new stainless appliances, new flooring and an upgraded ductless A/C. Association approval required.</p>
           <p class="contact">Listing agents: Carlos Sevilla and Jenn Vigoa · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="810 Lake Shore Dr #46">Join the Waitlist</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="810 Lake Shore Dr #46">Join the Waitlist</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+          </div>
         </div>
       </article>
 
@@ -1047,10 +1032,13 @@
           <h3>5427 Mendoza St</h3>
           <p class="where">West Palm Beach, FL 33415 · Garden Hills</p>
           <p class="price">$345,000<small></small></p>
-          <ul class="facts"><li>2 Bed</li><li>2 Bath</li><li>1,150 sq ft</li><li>Lake view</li><li>Screened patio</li><li>HOA $150/mo</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">2 Bath</li><li class="key">1,150 sq ft</li><li>Lake view</li><li>Screened patio</li><li>HOA $150/mo</li></ul>
           <p class="desc">One-story lake view townhouse in Garden Hills, with a screened patio overlooking the lake. Community pool and tennis courts.</p>
           <p class="contact">Listing agents: Carlos Sevilla and Jenn Vigoa · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="5427 Mendoza St">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="5427 Mendoza St">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -1066,10 +1054,14 @@
           <h3>9687 Pavarotti Terrace, Unit 101</h3>
           <p class="where">Boynton Beach, FL 33437 · Sun Valley East</p>
           <p class="price">$299,000<small></small></p>
-          <ul class="facts"><li>2 Bed</li><li>2 Bath</li><li>1,417 sq ft</li><li>End-unit villa</li><li>1-car garage</li><li>HOA $575/mo</li></ul>
+          <ul class="facts"><li class="key">2 Bed</li><li class="key">2 Bath</li><li class="key">1,417 sq ft</li><li>End-unit villa</li><li>1-car garage</li><li>HOA $575/mo</li></ul>
+          <p class="mls">MLS B26102609</p>
           <p class="desc">Remodeled single-level end-unit villa: new kitchen and baths, all-new appliances, fresh paint, an enclosed lanai and a private backyard with extra green space. Community heated pool, tennis, pickleball and a clubhouse with fitness center. MLS B26102609.</p>
           <p class="contact">Listing agent: Jenn Vigoa, Southern Select Realty</p>
-          <div class="acts"><a class="btn" href="#request" data-pick="9687 Pavarotti Ter #101">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="9687 Pavarotti Ter #101">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -1085,10 +1077,14 @@
           <h3>17895 70th Street N</h3>
           <p class="where">The Acreage (Loxahatchee), FL 33470</p>
           <p class="price">$305,000<small></small></p>
-          <ul class="facts"><li>1.14 acres</li><li>Zoned AR (Ag/Res)</li><li>No HOA</li><li>Vacant land</li></ul>
+          <ul class="facts"><li class="key">1.14 acres</li><li>Zoned AR (Ag/Res)</li><li>No HOA</li><li>Vacant land</li></ul>
+          <p class="mls">MLS B26093447</p>
           <p class="desc">Wooded 1.14-acre homesite in The Acreage, ready for you to build. No HOA. Frontier Elementary, Osceola Creek Middle and Seminole Ridge High (verify school assignment with the School District of Palm Beach County). Buyer to verify zoning and permitted use. MLS B26093447.</p>
           <p class="contact">Listing agent: Jenn Vigoa, Southern Select Realty</p>
-          <div class="acts"><a class="btn" href="#request" data-pick="17895 70th St N">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="17895 70th St N">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -1104,10 +1100,14 @@
           <h3>611 Windward Circle N</h3>
           <p class="where">Boynton Beach, FL 33435 · Casa Del Mar</p>
           <p class="price">$5,450<small> /month</small></p>
-          <ul class="facts"><li>3 Bed + bonus room</li><li>3.5 Bath</li><li>2,507 sq ft</li><li>2-car garage</li><li>Partially furnished</li><li>12-month lease</li></ul>
+          <ul class="facts"><li class="key">3 Bed + bonus room</li><li class="key">3.5 Bath</li><li class="key">2,507 sq ft</li><li>2-car garage</li><li>Partially furnished</li><li>12-month lease</li></ul>
+          <p class="mls">MLS B26110025</p>
           <p class="desc">Upgraded three-story end-unit townhome (built 2020) in a gated Intracoastal waterfront community. Impact windows, smart-home technology and an EV charger. A boat slip for up to a 35' boat is available to rent separately. MLS B26110025.</p>
           <p class="contact">Listing agent: Todd Weicholz, Southern Select Realty</p>
-          <div class="acts"><a class="btn" href="#request" data-pick="611 Windward Cir N">Request a Showing</a></div>
+          <div class="acts"><a class="btn" href="#request" data-pick="611 Windward Cir N">Request a Showing</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+          </div>
         </div>
       </article>
 
@@ -1123,34 +1123,16 @@
           <h3>3200 Broadway</h3>
           <p class="where">Riviera Beach, FL 33404 · US-1 frontage</p>
           <p class="price">$20,000<small> /month + NNN</small></p>
-          <ul class="facts"><li>±2.98 acres</li><li>±3,263 sq ft office</li><li>Garages &amp; storage</li><li>Zoned DG</li></ul>
+          <ul class="facts"><li class="key">±2.98 acres</li><li class="key">±3,263 sq ft office</li><li>Garages &amp; storage</li><li>Zoned DG</li></ul>
           <p class="desc">A rare nursery and yard site with a large open working and growing yard, about 5,062 sq ft under roof, minutes to Singer Island, Palm Beach Gardens and I-95. Tenant to verify zoning and permitted use with the City of Riviera Beach.</p>
           <p class="contact">Listing agent: Carlos Sevilla · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts"><a class="btn" href="#request" data-pick="3200 Broadway (nursery site)">Request a Tour</a></div>
-        </div>
-      </article>
-
-      <!-- 3140 Lake Shore Dr -->
-      <article class="listing" id="3140">
-        <div class="photos">
-          <img src="img/3140-apartments.jpg" alt="Aerial view of 3140 Lake Shore Dr on the Intracoastal" loading="lazy">
-          <img src="img/3140-dock.jpg" alt="Private pier at 3140 Lake Shore Dr" loading="lazy">
-          <img src="img/3140-pool.jpg" alt="Pool at 3140 Lake Shore Dr" loading="lazy">
-        </div>
-        <div class="info">
-          <span class="status s-soon">Coming soon · Join the waitlist</span>
-          <h3>3140 Lake Shore Dr</h3>
-          <p class="where">Riviera Beach, FL · Intracoastal Waterway · Minutes from Singer Island beaches</p>
-          <p class="price">Pricing &amp; availability TBA</p>
-          <ul class="facts"><li>20 Units</li><li>2 Bed</li><li>1 Bath</li><li>Newly Renovated</li><li>Intracoastal Waterfront</li><li>Private Pier &amp; Pool</li></ul>
-          <p class="desc">Coming soon: 20 newly renovated 2-bedroom, 1-bath apartments on the Intracoastal Waterway in Riviera Beach, with a private pier and pool, minutes from Singer Island beaches. Join the waitlist for pricing and launch updates. Joining a waitlist does not reserve a unit or guarantee approval.</p>
-          <p class="contact">Carlos Sevilla · Southern Select Realty · <a href="tel:+15619419007">561-941-9007</a></p>
-          <div class="acts">
-            <a class="btn" href="https://3140-lake-shore.pages.dev" target="_blank" rel="noopener">Join 3140 Waitlist</a>
-            <a class="btn line" href="tel:+15619419007">Call 561-941-9007</a>
+          <div class="acts"><a class="btn" href="#request" data-pick="3200 Broadway (nursery site)">Request a Tour</a>
+            <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
+            <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
           </div>
         </div>
       </article>
+
 
       <!-- Unit 25: hidden -->
       <!--
@@ -1193,7 +1175,7 @@
         <b>Prefer to pick a time yourself?</b>
         <p>Book a showing slot on Carlos's calendar for any listing that's available now.</p>
         <div class="action-row">
-          <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+          <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
           <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
         </div>
       </div>
@@ -1220,7 +1202,7 @@
       <p class="phone"><a href="tel:+15619419007">561-941-9007</a></p>
       <p>Southern Select Realty · 202 N Swinton Ave, Delray Beach, FL 33444</p>
       <div class="action-row">
-        <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+        <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
         <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
       </div>
     </div>
@@ -1277,7 +1259,7 @@
 </footer>
 
 <div class="sticky">
-  <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+  <a class="btn call" href="tel:+15619419007"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call 561-941-9007</a>
   <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
 </div>
 <script>

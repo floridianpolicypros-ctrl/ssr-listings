@@ -2,7 +2,7 @@
 > Palm Beach County rentals, homes, land, and a commercial lease shown by appointment through Carlos Sevilla, Sales Associate, Florida license SL3589106, Southern Select Realty.
 Base URL: https://ssr-listings.pages.dev/
 
-This site is a real-estate listings and showing-request page only. It is operated for Southern Select Realty, 202 N Swinton Ave, Delray Beach, FL 33444. Broker: Todd Weicholz. Contact: Carlos Sevilla, Sales Associate, Lic. SL3589106, phone +1-561-941-9007 (561-941-9007). Verify any Florida real estate license at myfloridalicense.com. Public lead capture is by phone, the showing-request form, the self-booking calendar, or the dedicated 3140 Lake Shore Dr waitlist page.
+This site is a real-estate listings and showing-request page only. It is operated for Southern Select Realty, 202 N Swinton Ave, Delray Beach, FL 33444. Broker: Todd Weicholz. Contact: Carlos Sevilla, Sales Associate, Lic. SL3589106, phone +1-561-941-9007 (561-941-9007). Verify any Florida real estate license at myfloridalicense.com. Public lead capture is by phone, the showing-request form, or the self-booking calendar.
 
 Coverage on this page: Lake Park, West Palm Beach (Garden Hills), Boynton Beach, The Acreage (Loxahatchee), and Riviera Beach, all in Palm Beach County, Florida.
 
@@ -43,10 +43,8 @@ Assistance animals are not pets and are not charged pet fees. Equal Housing Oppo
 - [17895 70th Street N](https://ssr-listings.pages.dev/#acreage): The Acreage (Loxahatchee), FL 33470; land for sale, active; $305,000; 1.14 acres; zoned AR (Ag/Res); no HOA; vacant land; MLS B26093447; buyer to verify zoning and permitted use
 - [611 Windward Circle N](https://ssr-listings.pages.dev/#windward): Boynton Beach, FL 33435, Casa Del Mar; for rent, active; $5,450/month; 3 bed + bonus room; 3.5 bath; 2,507 sq ft; 12-month lease; MLS B26110025
 - [3200 Broadway](https://ssr-listings.pages.dev/#nursery): Riviera Beach, FL 33404; commercial lease, active, available May 2027; $20,000/month + NNN; ±2.98 acres; ±3,263 sq ft office; zoned DG; tenant to verify zoning and permitted use with the City of Riviera Beach
-- [3140 Lake Shore Dr](https://ssr-listings.pages.dev/#3140): Riviera Beach, FL; coming soon waitlist; 20 units; 2 bed, 1 bath; newly renovated; Intracoastal waterfront; private pier and pool; minutes from Singer Island beaches; pricing and availability TBA; waitlist at https://3140-lake-shore.pages.dev; joining a waitlist does not reserve a unit or guarantee approval; no MLS number
 
 ## Contact
 - [Request a showing](https://ssr-listings.pages.dev/#request): Showing request and waitlist form
 - Phone: +1-561-941-9007
 - Office: Southern Select Realty, 202 N Swinton Ave, Delray Beach, FL 33444
-- 3140 waitlist: https://3140-lake-shore.pages.dev
