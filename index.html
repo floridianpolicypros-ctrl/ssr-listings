@@ -29,7 +29,6 @@
   "url": "https://ssr-listings.pages.dev/",
   "image": "https://ssr-listings.pages.dev/img/carlos.png",
   "telephone": "+1-561-941-9007",
-  "email": "csevillaagency@gmail.com",
   "identifier": {
     "@type": "PropertyValue",
     "name": "Florida real estate license",
@@ -49,7 +48,6 @@
     "name": "Southern Select Realty",
     "url": "https://ssr-listings.pages.dev/",
     "telephone": "+1-561-941-9007",
-    "email": "csevillaagency@gmail.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "202 N Swinton Ave",
@@ -120,7 +118,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Southern Select Realty available listings",
-  "numberOfItems": 10,
+  "numberOfItems": 11,
   "itemListOrder": "https://schema.org/ItemListUnordered",
   "itemListElement": [
     {
@@ -658,6 +656,41 @@
           "description": "$20,000 /month + NNN. Commercial lease, active, available May 2027."
         }
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "url": "https://ssr-listings.pages.dev/#3140",
+      "item": {
+        "@type": "RealEstateListing",
+        "@id": "https://ssr-listings.pages.dev/#3140",
+        "url": "https://ssr-listings.pages.dev/#3140",
+        "name": "3140 Lake Shore Dr, Riviera Beach, FL",
+        "description": "Coming soon: 20 newly renovated 2-bedroom, 1-bath apartments on the Intracoastal Waterway in Riviera Beach, with a private pier and pool, minutes from Singer Island beaches. Pricing and availability TBA. Joining a waitlist does not reserve a unit or guarantee approval.",
+        "image": "https://ssr-listings.pages.dev/img/3140-apartments.jpg",
+        "about": {
+          "@type": "ApartmentComplex",
+          "name": "3140 Lake Shore Dr",
+          "numberOfAccommodationUnits": 20,
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3140 Lake Shore Dr",
+            "addressLocality": "Riviera Beach",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+          "availability": "https://schema.org/PreOrder",
+          "url": "https://3140-lake-shore.pages.dev",
+          "description": "Pricing and availability TBA. Join the waitlist for pricing and launch updates.",
+          "offeredBy": {
+            "@id": "https://ssr-listings.pages.dev/#brokerage"
+          }
+        }
+      }
     }
   ]
 }
@@ -738,13 +771,12 @@
   .bar .brand{background:rgba(255,255,255,.92);border-radius:12px;padding:6px 12px;box-shadow:0 4px 14px rgba(0,0,0,.18);flex:0 0 auto}
   .bar img{height:40px;width:auto;display:block}
   .bar .actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
-  .bar .phone{display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.94);color:var(--ink);font-weight:700;text-decoration:none;padding:9px 14px;border-radius:999px;font-size:15px;letter-spacing:.2px;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}
-  .bar .phone:hover{filter:brightness(1.03)}
-  @media (max-width:520px){
-    .bar{padding:12px 14px}
+  .bar .btn.small{white-space:nowrap}
+  @media (max-width:700px){
+    .bar{flex-wrap:wrap;padding:12px 14px}
     .bar img{height:34px}
-    .bar .phone{font-size:14px;padding:8px 12px}
-    .bar .btn.small{display:none}
+    .bar .actions{width:100%;margin-left:0}
+    .bar .actions .btn{flex:1;padding:10px 12px;font-size:14px}
   }
   .btn{display:inline-block;background:var(--gold);color:#1b1b1b;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;letter-spacing:.2px;border:0;cursor:pointer;font-size:16px;text-align:center}
   .btn:hover{filter:brightness(1.05)}
@@ -794,15 +826,21 @@
   .s-soon{background:#F3E6C8;color:#6A4D12}
   .s-comm{background:#D9E7EB;color:var(--sea)}
   .info h3{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.15;margin:0 0 4px}
-  .info .where{color:var(--muted);margin:0 0 14px;font-size:15px}
-  .price{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--green);margin:0 0 4px}
+  .info .where{color:var(--ink);margin:0 0 10px;font-size:16px;font-weight:600}
+  .price{font-family:var(--serif);font-size:32px;font-weight:600;color:var(--green);margin:0 0 8px}
   .price small{font-family:var(--sans);font-size:15px;font-weight:500;color:var(--muted)}
-  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px;padding:0;list-style:none}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 12px;padding:0;list-style:none}
   .facts li{background:var(--cream);border-radius:8px;padding:6px 11px;font-size:14px;font-weight:600}
+  .facts li.key{background:var(--sea);color:#fff}
+  .mls{margin:0 0 12px;font-size:14px;font-weight:700;color:var(--sea);letter-spacing:.3px}
   .info p.contact{font-size:14px;color:var(--ink);margin:0 0 18px}
   .info p.contact a{font-weight:600}
   .info p.desc{color:var(--muted);font-size:15.5px;margin:0 0 20px}
-  .info .acts{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+  .info .acts{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+  .info .acts .btn{padding:11px 16px;font-size:14px}
+  .action-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+  .broker-line{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--ink);margin:0 0 6px}
+  footer .broker-line{color:#fff;font-size:18px}
   .fine{font-size:13.5px;color:var(--muted)}
   @media (max-width:860px){
     .listing,.listing:nth-child(even){grid-template-columns:1fr}
@@ -868,8 +906,8 @@
 <header class="bar">
   <span class="brand"><img src="img/logo.png" alt="Southern Select Realty"></span>
   <div class="actions">
-    <a class="phone" href="tel:+15619419007" aria-label="Call Southern Select Realty at 561-941-9007">561-941-9007</a>
-    <a class="btn small" href="#request">Request a Showing</a>
+    <a class="btn small" href="tel:+15619419007">Call 561-941-9007</a>
+    <a class="btn small" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
   </div>
 </header>
 
@@ -881,9 +919,10 @@
     <p class="sub">Condos and townhomes for rent, homes and land for sale, from Lake Park to Boynton Beach and The Acreage. Pick a listing and request a showing; we'll call you within one business hour.</p>
     <p class="sub" style="font-size:14px;opacity:.9">We never ask for a deposit, wire or payment before you tour and apply.</p>
     <div class="ctas">
-      <a class="btn" href="#listings">See the Listings</a>
+      <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+      <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+      <a class="btn ghost" href="#listings">See the Listings</a>
       <a class="btn ghost" href="#request">Request a Showing</a>
-      <a class="btn ghost" href="tel:+15619419007">Call 561-941-9007</a>
     </div>
   </div>
 </section>
@@ -1091,6 +1130,28 @@
         </div>
       </article>
 
+      <!-- 3140 Lake Shore Dr -->
+      <article class="listing" id="3140">
+        <div class="photos">
+          <img src="img/3140-apartments.jpg" alt="Aerial view of 3140 Lake Shore Dr on the Intracoastal" loading="lazy">
+          <img src="img/3140-dock.jpg" alt="Private pier at 3140 Lake Shore Dr" loading="lazy">
+          <img src="img/3140-pool.jpg" alt="Pool at 3140 Lake Shore Dr" loading="lazy">
+        </div>
+        <div class="info">
+          <span class="status s-soon">Coming soon · Join the waitlist</span>
+          <h3>3140 Lake Shore Dr</h3>
+          <p class="where">Riviera Beach, FL · Intracoastal Waterway · Minutes from Singer Island beaches</p>
+          <p class="price">Pricing &amp; availability TBA</p>
+          <ul class="facts"><li>20 Units</li><li>2 Bed</li><li>1 Bath</li><li>Newly Renovated</li><li>Intracoastal Waterfront</li><li>Private Pier &amp; Pool</li></ul>
+          <p class="desc">Coming soon: 20 newly renovated 2-bedroom, 1-bath apartments on the Intracoastal Waterway in Riviera Beach, with a private pier and pool, minutes from Singer Island beaches. Join the waitlist for pricing and launch updates. Joining a waitlist does not reserve a unit or guarantee approval.</p>
+          <p class="contact">Carlos Sevilla · Southern Select Realty · <a href="tel:+15619419007">561-941-9007</a></p>
+          <div class="acts">
+            <a class="btn" href="https://3140-lake-shore.pages.dev" target="_blank" rel="noopener">Join 3140 Waitlist</a>
+            <a class="btn line" href="tel:+15619419007">Call 561-941-9007</a>
+          </div>
+        </div>
+      </article>
+
       <!-- Unit 25: hidden -->
       <!--
       <article class="listing" id="u25"> ... </article>
@@ -1131,9 +1192,14 @@
       <div class="book">
         <b>Prefer to pick a time yourself?</b>
         <p>Book a showing slot on Carlos's calendar for any listing that's available now.</p>
-        <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing Time</a>
+        <div class="action-row">
+          <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+          <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+        </div>
       </div>
+      <p class="broker-line">Southern Select Realty</p>
       <p class="call-line">Call Southern Select Realty at <a href="tel:+15619419007">561-941-9007</a></p>
+      <p class="fine">Carlos Sevilla, Sales Associate, Lic. SL3589106 · 202 N Swinton Ave, Delray Beach, FL 33444 · Verify at <a href="https://www.myfloridalicense.com/" target="_blank" rel="noopener">myfloridalicense.com</a>.</p>
       <p class="fine" style="margin-top:18px">Joining a waitlist does not reserve a unit or guarantee approval. Condo rentals require association approval.</p>
       <p class="fine">Working with a REALTOR®? Have your agent call <a href="tel:+15619419007">561-941-9007</a> to schedule.</p>
     </div>
@@ -1147,11 +1213,16 @@
   <div class="wrap agent">
     <img class="head" src="img/carlos.png" alt="Carlos Sevilla">
     <div>
+      <p class="broker-line">Southern Select Realty</p>
       <h3>Carlos Sevilla, REALTOR&reg;</h3>
       <p>Sales Associate, Lic. SL3589106 · Southern Select Realty, Licensed Real Estate Broker</p>
-      <p style="font-size:13px">Verify any Florida real estate license at myfloridalicense.com.</p>
+      <p style="font-size:13px">Verify any Florida real estate license at <a href="https://www.myfloridalicense.com/" target="_blank" rel="noopener">myfloridalicense.com</a>.</p>
       <p class="phone"><a href="tel:+15619419007">561-941-9007</a></p>
       <p>Southern Select Realty · 202 N Swinton Ave, Delray Beach, FL 33444</p>
+      <div class="action-row">
+        <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+        <a class="btn line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
+      </div>
     </div>
     <img class="logo" src="img/logo.png" alt="Southern Select Realty logo">
   </div>
@@ -1197,14 +1268,17 @@
       <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 11h3v10h16V11h3L12 2zm-6 9.6L12 6.6l6 5V19H6v-7.4zM8 12h8v2H8zm0 3h8v2H8z"/></svg>
       Equal Housing Opportunity
     </div>
-    <p>Southern Select Realty · <a href="tel:+15619419007">561-941-9007</a> · 202 N Swinton Ave, Delray Beach, FL 33444. Information is believed accurate but not guaranteed and is subject to change. Prices, availability and terms may change without notice. Commercial tenants must verify zoning and permitted use with the city.</p>
+    <p class="broker-line">Southern Select Realty</p>
+    <p>Licensed Real Estate Broker · 202 N Swinton Ave, Delray Beach, FL 33444 · <a href="tel:+15619419007">561-941-9007</a></p>
+    <p>Carlos Sevilla, Sales Associate, Lic. SL3589106. Verify any Florida real estate license at <a href="https://www.myfloridalicense.com/" target="_blank" rel="noopener">myfloridalicense.com</a>.</p>
+    <p>Information is believed accurate but not guaranteed and is subject to change. Prices, availability and terms may change without notice. Commercial tenants must verify zoning and permitted use with the city. Buyers and tenants should verify zoning and school assignment independently.</p>
     <p><a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
 
 <div class="sticky">
-  <a class="btn line" href="tel:+15619419007">Call 561-941-9007</a>
-  <a class="btn" href="#request">Request a Showing</a>
+  <a class="btn" href="tel:+15619419007">Call 561-941-9007</a>
+  <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0pj9xVNeR3Kd0zYg2l-9XkOi-ibq9qc2FdLc5lYnpvcnlLG-5tyTDfo7lDlLtx2IGZ2d0Vdz5I" target="_blank" rel="noopener">Book a Showing</a>
 </div>
 <script>
 (function(){
